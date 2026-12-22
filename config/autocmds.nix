@@ -19,7 +19,7 @@
         group = "highlight-yank";
         callback = lib.generators.mkLuaInline ''
           function()
-            vim.highlight.on_yank()
+            vim.hl.hl_op("y", {})
           end
         '';
         desc = "Highlight when yanking text.";
